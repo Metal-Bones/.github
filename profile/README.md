@@ -6,9 +6,10 @@
 
 <p align="center"><strong>Context as code to solve semantic alignment for agents.</strong></p>
 
-Your team's intent, composed into checks every agent's work must pass. The model is built from
-your written source, and every answer is recorded. Work is written as compositions: `plan` shows
-what will run, `apply` runs it.
+You have written down what done means: specs, policies, conventions. Your agents' work still drifts
+from it. Metal Bones turns those documents into a model and asks its checks of each change an agent
+makes, recording every answer. You write it as `.bones` compositions: `bones plan` shows what will
+run, `bones apply` runs it.
 
 | Part | What it is |
 | --- | --- |
